@@ -3,11 +3,11 @@
 
 Projeto de Análise de Dados
 
-Objetivo
+#Objetivo
 
 Desenvolver um projeto colaborativo de análise de dados utilizando metodologias ágeis (Scrum) para organizar as atividades e acompanhar os resultados.
 
-Equipe
+#Equipe
 
 Scrum Master: [Nome]
 
@@ -17,7 +17,7 @@ Integrante 2: [Nome]
 
 Integrante 3: [Nome]
 
-Ferramentas utilizadas
+#Ferramentas utilizadas:
 
 GitHub: gerenciamento do projeto e versionamento de arquivos.
 
@@ -27,7 +27,7 @@ Python / Jupyter Notebook: análise de dados.
 
 Power BI: visualização de dados.
 
-Etapas do projeto
+#Etapas do projeto:
 
 Coleta de dados.
 
@@ -39,7 +39,7 @@ Visualização.
 
 Apresentação dos resultados.
 
-Metodologia
+#Metodologia
 
 Utilização de Scrum e quadro Kanban para distribuir tarefas, acompanhar o progresso e facilitar a colaboração entre os integrantes.
 
@@ -53,7 +53,7 @@ Atrasos na conclusão de tarefas.
 
 Inconsistências na base de dados.
 
-Soluções
+#Soluções
 
 Reuniões diárias.
 
