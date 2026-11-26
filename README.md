@@ -9,13 +9,13 @@ Desenvolver um projeto colaborativo de análise de dados utilizando metodologias
 
 #Equipe
 
-Scrum Master: [Nome]
+Scrum Master: Mauricio Cosme 
 
-Integrante 1: [Nome]
+Integrante 1: Diogo.M
 
-Integrante 2: [Nome]
+Integrante 2: João.G
 
-Integrante 3: [Nome]
+Integrante 3: Lucas.G
 
 #Ferramentas utilizadas:
 
