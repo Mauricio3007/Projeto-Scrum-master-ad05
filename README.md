@@ -17,6 +17,9 @@ Integrante 2: João.G
 
 Integrante 3: Lucas.G
 
+Integrante 4: Rosa.V
+
+
 #Ferramentas utilizadas:
 
 GitHub: gerenciamento do projeto e versionamento de arquivos.
